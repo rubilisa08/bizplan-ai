@@ -1,0 +1,6 @@
+{
+  "_note": "손으로 계산한 정답. 예산은 normal/budget.csv를 쓴다. 거래일이 없으므로 차이 분해와 월말 예측은 '거래 내역이 필요합니다'.",
+  "variance": { "total": { "budget": 21000000, "actual": 17000000, "diff": -4000000, "rate": 81.0 } },
+  "breakdown": "requires_transactions",
+  "monthEnd": "requires_transactions"
+}

@@ -1,0 +1,127 @@
+{
+  "_note": "손으로 계산한 정답. 계산 코드의 출력으로 이 파일을 갱신하지 않는다. 계산 근거는 fixtures/README.md 참고.",
+  "period": "2026-11",
+  "asOfDate": "2026-11-20",
+  "variance": {
+    "total": { "budget": 21000000, "actual": 17800000, "diff": -3200000, "rate": 84.8 },
+    "byDepartment": {
+      "마케팅팀": { "budget": 10000000, "actual": 8000000, "diff": -2000000, "rate": 80.0 },
+      "개발팀": { "budget": 6000000, "actual": 5800000, "diff": -200000, "rate": 96.7 },
+      "경영지원팀": { "budget": 5000000, "actual": 4000000, "diff": -1000000, "rate": 80.0 }
+    },
+    "byCategory": {
+      "광고선전비": { "budget": 10000000, "actual": 8000000, "diff": -2000000, "rate": 80.0 },
+      "외주용역비": { "budget": 6000000, "actual": 5000000, "diff": -1000000, "rate": 83.3 },
+      "임차료": { "budget": 3000000, "actual": 3000000, "diff": 0, "rate": 100.0 },
+      "복리후생비": { "budget": 2000000, "actual": 1000000, "diff": -1000000, "rate": 50.0 },
+      "소프트웨어 구독료": { "budget": 0, "actual": 800000, "diff": 800000, "rate": null }
+    }
+  },
+  "monthEnd": {
+    "noAnswers": {
+      "lines": {
+        "마케팅팀/광고선전비": { "actualToDate": 8000000, "forecast": 12000000, "budget": 10000000, "overrun": 2000000 },
+        "개발팀/외주용역비": { "actualToDate": 5000000, "forecast": 7500000, "budget": 6000000, "overrun": 1500000 },
+        "경영지원팀/임차료": { "actualToDate": 3000000, "forecast": 3000000, "budget": 3000000, "overrun": 0 },
+        "경영지원팀/복리후생비": { "actualToDate": 1000000, "forecast": 1500000, "budget": 2000000, "overrun": -500000 },
+        "개발팀/소프트웨어 구독료": { "actualToDate": 800000, "forecast": 1200000, "budget": 0, "overrun": 1200000 }
+      },
+      "total": { "forecast": 25200000, "budget": 21000000, "overrun": 4200000 }
+    },
+    "hanbitOneOff": {
+      "_answer": "2026-11-14 한빛기획 3,300,000원 = 일회성",
+      "lines": {
+        "마케팅팀/광고선전비": { "forecast": 10350000, "overrun": 350000 }
+      },
+      "total": { "forecast": 23550000, "overrun": 2550000 }
+    },
+    "wellnessPulledForward": {
+      "_answer": "2026-11-18 웰니스몰 600,000원 = 다음 달 지출이 당겨진 것",
+      "lines": {
+        "경영지원팀/복리후생비": { "forecast": 1200000, "overrun": -800000 }
+      },
+      "total": { "forecast": 24900000, "overrun": 3900000 }
+    }
+  },
+  "annual": {
+    "budgetMethod": {
+      "lines": {
+        "마케팅팀/광고선전비": { "closedActual": 96000000, "currentMonthForecast": 12000000, "remainingExpected": 10000000, "landing": 118000000, "annualBudget": 120000000, "diff": -2000000 },
+        "개발팀/외주용역비": { "closedActual": 60000000, "currentMonthForecast": 7500000, "remainingExpected": 6000000, "landing": 73500000, "annualBudget": 72000000, "diff": 1500000 },
+        "경영지원팀/임차료": { "closedActual": 30000000, "currentMonthForecast": 3000000, "remainingExpected": 3000000, "landing": 36000000, "annualBudget": 36000000, "diff": 0 },
+        "경영지원팀/복리후생비": { "closedActual": 15000000, "currentMonthForecast": 1500000, "remainingExpected": 2000000, "landing": 18500000, "annualBudget": 24000000, "diff": -5500000 },
+        "개발팀/소프트웨어 구독료": { "closedActual": 0, "currentMonthForecast": 1200000, "remainingExpected": 0, "landing": 1200000, "annualBudget": 0, "diff": 1200000 }
+      },
+      "total": { "landing": 247200000, "annualBudget": 252000000, "diff": -4800000 }
+    },
+    "avg3Method": {
+      "lines": {
+        "마케팅팀/광고선전비": { "remainingExpected": 11000000, "landing": 119000000, "diff": -1000000 },
+        "개발팀/외주용역비": { "remainingExpected": 6000000, "landing": 73500000, "diff": 1500000 },
+        "경영지원팀/임차료": { "remainingExpected": 3000000, "landing": 36000000, "diff": 0 },
+        "경영지원팀/복리후생비": { "remainingExpected": 1500000, "landing": 18000000, "diff": -6000000 },
+        "개발팀/소프트웨어 구독료": { "remainingExpected": 0, "landing": 1200000, "diff": 1200000 }
+      },
+      "total": { "landing": 247700000, "annualBudget": 252000000, "diff": -4300000 }
+    },
+    "budgetMethodWellnessPulledForward": {
+      "_answer": "2026-11-18 웰니스몰 600,000원 = 다음 달 지출이 당겨진 것",
+      "lines": {
+        "경영지원팀/복리후생비": { "currentMonthForecast": 1200000, "remainingExpected": 1400000, "landing": 17600000, "diff": -6400000 }
+      },
+      "total": { "landing": 246300000, "diff": -5700000 }
+    }
+  },
+  "breakdown": {
+    "마케팅팀/광고선전비": {
+      "topTransactions": [
+        { "date": "2026-11-14", "vendor": "한빛기획", "amount": 3300000, "share": 41.3 },
+        { "date": "2026-11-03", "vendor": "구글코리아", "amount": 2500000, "share": 31.3 },
+        { "date": "2026-11-17", "vendor": "구글코리아", "amount": 1200000, "share": 15.0 },
+        { "date": "2026-11-10", "vendor": "메타플랫폼스", "amount": 1000000, "share": 12.5 }
+      ],
+      "newVendors": [{ "vendor": "한빛기획", "amount": 3300000 }],
+      "surgingVendors": [],
+      "duplicateSuspects": []
+    },
+    "개발팀/외주용역비": {
+      "topTransactions": [
+        { "date": "2026-11-05", "vendor": "코드웍스", "amount": 2000000, "share": 40.0 },
+        { "date": "2026-11-12", "vendor": "데브파트너스", "amount": 1500000, "share": 30.0 },
+        { "date": "2026-11-13", "vendor": "데브파트너스", "amount": 1500000, "share": 30.0 }
+      ],
+      "newVendors": [],
+      "surgingVendors": [{ "vendor": "데브파트너스", "current": 3000000, "previous": 2000000, "increaseRate": 50.0 }],
+      "duplicateSuspects": [{ "vendor": "데브파트너스", "amount": 1500000, "dates": ["2026-11-12", "2026-11-13"] }]
+    },
+    "경영지원팀/복리후생비": {
+      "newVendors": [{ "vendor": "웰니스몰", "amount": 600000 }],
+      "surgingVendors": [],
+      "duplicateSuspects": []
+    },
+    "개발팀/소프트웨어 구독료": {
+      "_note": "10월에 이 라인 거래가 없지만 다른 라인에는 10월 데이터가 있으므로 '전월 데이터 없음'이 아니라 신규 거래처로 본다",
+      "newVendors": [{ "vendor": "클라우드원", "amount": 800000 }]
+    }
+  },
+  "scenario": {
+    "_base": "monthEnd.noAnswers 기준. 기준 예상 25,200,000 / 예산 21,000,000",
+    "ad10": {
+      "input": { "reductions": [{ "line": "마케팅팀/광고선전비", "rate": 10 }], "extraBudget": 0, "deferral": 0 },
+      "savings": 400000, "adjustedForecast": 24800000, "adjustedBudget": 21000000, "gap": 3800000
+    },
+    "ad20": {
+      "input": { "reductions": [{ "line": "마케팅팀/광고선전비", "rate": 20 }], "extraBudget": 0, "deferral": 0 },
+      "savings": 800000, "adjustedForecast": 24400000, "adjustedBudget": 21000000, "gap": 3400000
+    },
+    "mixed": {
+      "input": { "reductions": [{ "line": "개발팀/외주용역비", "rate": 10 }], "extraBudget": 2000000, "deferral": 1000000 },
+      "savings": 250000, "adjustedForecast": 23950000, "adjustedBudget": 23000000, "gap": 950000
+    },
+    "fixedLine": {
+      "_note": "임차료는 고정비로 이미 전액 발생해 남은 기간 예상 지출이 0이므로 절감액도 0",
+      "input": { "reductions": [{ "line": "경영지원팀/임차료", "rate": 20 }], "extraBudget": 0, "deferral": 0 },
+      "savings": 0, "adjustedForecast": 25200000, "adjustedBudget": 21000000, "gap": 4200000
+    }
+  }
+}

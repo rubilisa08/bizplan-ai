@@ -1,0 +1,7 @@
+{
+  "_note": "손으로 계산한 정답. 소계·합계 행을 제외하지 않으면 예산이 두 배가 된다.",
+  "subtotalRowCount": 4,
+  "subtotalRowNumbers": [3, 5, 8, 9],
+  "budgetTotalExcludingSubtotals": 21000000,
+  "budgetTotalIncludingSubtotals": 42000000
+}
